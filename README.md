@@ -1,3 +1,52 @@
+
+##Project Description
+
+The Destination Search App is a simple and interactive React application that allows users to search for different travel destinations. As users type in the search input, the list of destinations dynamically filters and displays matching results along with their images.
+
+This project demonstrates the use of React components, props, state management, and real-time search functionality. 
+
+##Features
+
+🔍 Real-time Search
+Instantly filters destinations based on user input.
+
+🖼️ Image Display
+Each destination is displayed with a corresponding image.
+
+⚡ Dynamic Rendering
+Updates UI automatically without page reload.
+
+📱 Responsive Design
+Works smoothly on different screen sizes.
+
+🧩 Component-Based Architecture
+Uses reusable React components for clean structure. 
+
+##Technologies Used
+
+React JS
+
+JavaScript (ES6+)
+
+HTML5
+
+CSS3
+
+JSX
+
+Functional Components & Props 
+
+##Installation Steps
+
+1. Clone the repository git clone https://github.com/PANJAMYNASAIRAM/Destination-Search.git
+2. Go to project folder "cd Destination-Search"
+3. Install dependencies "npm install"
+4. Start the project "npm start"
+
+##Live Demo
+
+https://PANJAMYNASAIRAM.github.io/Destination-Search  
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
